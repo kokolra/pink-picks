@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kokolra.github.io/pink-picks/sitemap.xml
